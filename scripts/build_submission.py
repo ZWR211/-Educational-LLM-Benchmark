@@ -120,6 +120,41 @@ def from_tal(r):
     }
 
 
+def from_extra(cand, a):
+    pid = cand["pid"]
+    no = pid.split("-")[-1]
+    choices = {}
+    if cand["type"] == "单选题":
+        for opt in cand["options"]:
+            k, v = split_choice(opt)
+            if k:
+                choices[k] = v
+    return {
+        "question_type": "single_choice" if cand["type"] == "单选题" else "fill_blank",
+        "question": cand["question"],
+        "img_url": None,
+        "choices": choices,
+        "answers": [str(a["answer"])],
+        "grade": 9,
+        "subject": "数学",
+        "source": f"{cand['paper_title']} 第{no}题（原题收录）",
+        "source_url": None,
+        "meta_data": {
+            "group_name": GROUP,
+            "subset": "中考真题",
+            "domain": a["domain"],
+            "difficulty": a["difficulty"],
+            "knowledge_points": [a["kp"]],
+            "explanation": a["analysis"],
+            "paper_name": None,
+            "question_number": pid,
+            "source_type": "真题",
+            "verify_status": "答案经逐题求解校验",
+            "original_id": pid,
+        },
+    }
+
+
 def norm_q(t):
     return re.sub(r"\s+", "", str(t)).replace("（", "(").replace("）", ")")
 
@@ -166,7 +201,25 @@ def main():
                 tal.append(rec)
     print(f"TAL 初中可用：{len(tal)}")
 
+    extra_c = os.path.join(BASE, "data", "extra", "candidates.json")
+    extra_a = os.path.join(BASE, "data", "extra", "extra_answers.json")
+    extra = []
+    if os.path.exists(extra_c) and os.path.exists(extra_a):
+        cands = {c["pid"]: c for c in json.load(open(extra_c, encoding="utf-8"))}
+        answers = json.load(open(extra_a, encoding="utf-8"))
+        for pid, a in answers.items():
+            if pid not in cands:
+                continue
+            rec = from_extra(cands[pid], a)
+            k = norm_q(rec["question"])
+            if k in seen:
+                continue
+            seen.add(k)
+            extra.append(rec)
+    print(f"中考真题（求解校验）：{len(extra)}")
+
     rows.extend(tal)
+    rows.extend(extra)
 
     errs = validate(rows)
     os.makedirs(OUT_DIR, exist_ok=True)

@@ -38575,5 +38575,1675 @@
       "verify_status": "答案来自原始题集",
       "original_id": "TAL-6cb6f211c8"
     }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "将抛物线y=x²+2x-1向右平移3个单位后得到新抛物线的顶点坐标为()",
+    "img_url": null,
+    "choices": {
+      "A": "(-4,-1)",
+      "B": "(-4,2)",
+      "C": "(2,1)",
+      "D": "(2,-2)"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2024年江苏省南通市初中毕业生统一考试数学试卷 第1题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "二次函数图象平移"
+      ],
+      "explanation": "y=x²+2x-1=(x+1)²-2，右移3个单位，顶点由(-1,-2)变为(2,-2)。",
+      "paper_name": null,
+      "question_number": "K1000-1",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1000-1"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "平面直角坐标系xOy中,已知A(3,0),B(0,3).直线y=kx+b(k,b为常数,且k>0)经过点(1,0),并把△AOB分成两部分,其中靠近原点部分的面积为15/4,则k的值为",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "3/5"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2024年江苏省南通市初中毕业生统一考试数学试卷 第4题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "较难",
+      "knowledge_points": [
+        "一次函数与三角形面积"
+      ],
+      "explanation": "直线过(1,0)得b=-k，与AB交于((k+3)/(k+1), 2k/(k+1))。靠原点部分面积 18/4-2k/(k+1)=15/4，解得 k=3/5。",
+      "paper_name": null,
+      "question_number": "K1000-4",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1000-4"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "实数2的倒数是()",
+    "img_url": null,
+    "choices": {
+      "A": "-2",
+      "B": "2",
+      "C": "-1/2",
+      "D": "1/2"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第1题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "倒数"
+      ],
+      "explanation": "2 的倒数是 1/2。",
+      "paper_name": null,
+      "question_number": "K1005-1",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-1"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "下列运算中正确的是()",
+    "img_url": null,
+    "choices": {
+      "A": "(a-b)²=a²-b²",
+      "B": "5a-2a=3a",
+      "C": "(a³)²=a^5",
+      "D": "3a²×2a³=6a^6"
+    },
+    "answers": [
+      "B"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第3题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "整式的运算"
+      ],
+      "explanation": "5a-2a=3a 正确；A 漏中间项，C 应为 a^6，D 应为 6a^5。",
+      "paper_name": null,
+      "question_number": "K1005-3",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-3"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "在平面直角坐标系中,点P(1,2)关于原点的对称点P′的坐标是",
+    "img_url": null,
+    "choices": {
+      "A": "(1,2)",
+      "B": "(-1,2)",
+      "C": "(1,-2)",
+      "D": "(-1,-2)"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第5题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "关于原点对称的点的坐标"
+      ],
+      "explanation": "关于原点对称，横纵坐标均变号，得 (-1,-2)。",
+      "paper_name": null,
+      "question_number": "K1005-5",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-5"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "在平面直角坐标系中，函数y=(4)/(x+2)的图像与坐标轴的交点个数是（）",
+    "img_url": null,
+    "choices": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "4"
+    },
+    "answers": [
+      "B"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第7题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "反比例函数图象与坐标轴交点"
+      ],
+      "explanation": "x=0 时 y=2，与 y 轴交于 (0,2)；y=0 无解，故只有 1 个交点。",
+      "paper_name": null,
+      "question_number": "K1005-7",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-7"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "近年来扬州经济稳步发展:2024年4月26日,扬州市统计局、国家统计局扬州调查队联合发布一季度全市实现地区生产总值约18700000万元,把18700000这个数用科学记数法表示为",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "1.87×10^7"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第9题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "科学记数法"
+      ],
+      "explanation": "18700000 = 1.87×10^7。",
+      "paper_name": null,
+      "question_number": "K1005-9",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-9"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "分解因式:2a²-4a+2=",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "2(a-1)²"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第10题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "提公因式与公式法因式分解"
+      ],
+      "explanation": "2a²-4a+2 = 2(a²-2a+1) = 2(a-1)²。",
+      "paper_name": null,
+      "question_number": "K1005-10",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-10"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "若二次根式√(x-2)有意义,则x的取值范围是",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "x≥2"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第12题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "二次根式有意义的条件"
+      ],
+      "explanation": "被开方数非负：x-2≥0，得 x≥2。",
+      "paper_name": null,
+      "question_number": "K1005-12",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-12"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "若用半径为10cm的半圆形纸片围成一个圆锥的侧面,则这个圆锥底面圆的半径为",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "5"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第13题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "圆锥的侧面展开图"
+      ],
+      "explanation": "半圆弧长 10π 等于圆锥底面周长，2πr=10π，r=5。",
+      "paper_name": null,
+      "question_number": "K1005-13",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-13"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "《九章算术》是中国古代的数学专著,是《算经十书》中最重要的一部,书中第八章内容\"方程\"里记载了一个有趣的追及问题,可理解为:速度快的人每分钟走100米,速度慢的人每分钟走60米,现在速度慢的人先走100米,速度快的人去追他.问速度快的人追上他需要分钟.",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "2.5"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "江苏省扬州市2024年初中毕业升学考试数学 第15题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "一元一次方程的应用（追及问题）"
+      ],
+      "explanation": "追及问题：100÷(100-60)=2.5 分钟。",
+      "paper_name": null,
+      "question_number": "K1005-15",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1005-15"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "估计√(3)×(2√(3)+√(5))的值应在",
+    "img_url": null,
+    "choices": {
+      "A": "10和11之间",
+      "B": "9和10之间",
+      "C": "8和9之间",
+      "D": "7和8之间"
+    },
+    "answers": [
+      "B"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年重庆市中考数学试卷A卷 第7题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "二次根式的运算与估算"
+      ],
+      "explanation": "√3(2√3+√5)=6+√15≈9.87，在 9 和 10 之间。",
+      "paper_name": null,
+      "question_number": "K101-7",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K101-7"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "小区新增了一家快递店,第一天揽件200件,第三天揽件242件,设该快递店揽件日平均增长率为x,根据题意,下面所列方程正确的是",
+    "img_url": null,
+    "choices": {
+      "A": "200(1+x)²=242",
+      "B": "200(1-x)²=242",
+      "C": "200(1+2x)=242",
+      "D": "200(1-2x)=242"
+    },
+    "answers": [
+      "A"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年重庆市中考数学试卷A卷 第8题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "一元二次方程的应用（增长率）"
+      ],
+      "explanation": "第一天 200 件，第三天 200(1+x)²=242。",
+      "paper_name": null,
+      "question_number": "K101-8",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K101-8"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "计算:|-4|+(3-π)^0=",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "5"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年重庆市中考数学试卷A卷 第13题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "实数的混合运算"
+      ],
+      "explanation": "|-4|=4，(3-π)^0=1，和为 5。",
+      "paper_name": null,
+      "question_number": "K101-13",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K101-13"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "有三张完全一样正面分别写有字母A,B,C的卡片.将其背面朝上并洗匀,从中随机抽取一张,记下卡片上的字母后放回洗匀,再从中随机抽取一张,则抽取的两张卡片上的字母相同的概率是",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "1/3"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年重庆市中考数学试卷A卷 第14题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "统计与概率",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "简单事件的概率"
+      ],
+      "explanation": "放回抽取共 3×3=9 种，字母相同 3 种，概率 1/3。",
+      "paper_name": null,
+      "question_number": "K101-14",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K101-14"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "为进一步改善生态环境,村委会决定在甲、乙、丙三座山上种植香樟和红枫.初步预算,这三座山各需两种树木数量和之比为5:6:7,需香樟数量之比为4:3:9,并且甲、乙两山需红枫数量之比为2:3.在实际购买时,香樟的价格比预算低20%,红枫的价格比预算高25%,香樟购买数量减少了6.25%,结果发现所花费用恰好与预算费用相等,则实际购买香樟的总费用与实际购买红枫的总费用之比为",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "3/5"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年重庆市中考数学试卷A卷 第16题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "较难",
+      "knowledge_points": [
+        "二元一次方程组的应用"
+      ],
+      "explanation": "设三山总量 5k,6k,7k、香樟 4t,3t,9t，由红枫比 2:3 得 k=2t。实际香樟 0.8p×15t=12pt，红枫 1.25q×20t=25qt，与预算 16pt+20qt 相等得 p:q=5:4，故费用比 15:25=3:5。",
+      "paper_name": null,
+      "question_number": "K101-16",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K101-16"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "（2024×长沙）为庆祝中国改革开放46周年，某中学举办了一场精彩纷呈的庆祝活动，现场参与者均为在校中学生，其中有一个活动项目是\"选数字猜出生年份\",该活动项目主持人要求参与者从1,2,3,4,5,6,7,8,9这九个数字中任取一个数字,先乘以10,再加上4.6，将此时的运算结果再乘以10，然后加上1978，最后减去参与者的出生年份（注：出生年份是一个四位数，比如2010年对应的四位数是2010），得到最终的运算结果。只要参与者报出最终的运算结果，主持人立马就知道参与者的出生年份。若某位参与者报出的最终的运算结果是915,则这位参与者的出生年份是.",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "2009"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2024年湖南省长沙市中考数学试卷 第2题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "一元一次方程的应用"
+      ],
+      "explanation": "设取数字 d，结果为 100d+2024-Y=915，即 Y=100d+1109。d=9 时 Y=2009，符合中学生出生年份。",
+      "paper_name": null,
+      "question_number": "K1058-2",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K1058-2"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "下列各数中为无理数的是()",
+    "img_url": null,
+    "choices": {
+      "A": "√(2)",
+      "B": "1.5",
+      "C": "0",
+      "D": "-1"
+    },
+    "answers": [
+      "A"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年玉林市中考数学真题 第2题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "无理数的概念"
+      ],
+      "explanation": "√2 是无理数；1.5、0、-1 都是有理数。",
+      "paper_name": null,
+      "question_number": "K107-2",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K107-2"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "今年我市高中计划招生52300人,将数据52300用科学记数法表示是()",
+    "img_url": null,
+    "choices": {
+      "A": "0.523×10^5",
+      "B": "5.23×10³",
+      "C": "5.23×10^4",
+      "D": "52.3×10³"
+    },
+    "answers": [
+      "C"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年玉林市中考数学真题 第3题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "科学记数法"
+      ],
+      "explanation": "52300 = 5.23×10^4。",
+      "paper_name": null,
+      "question_number": "K107-3",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K107-3"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "若顺次连接四边形ABCD各边的中点所得的四边形是正方形,则四边形ABCD的两条对角线AC,BD一定是()",
+    "img_url": null,
+    "choices": {
+      "A": "互相平分",
+      "B": "互相垂直",
+      "C": "互相平分且相等",
+      "D": "互相垂直且相等"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年玉林市中考数学真题 第10题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "中点四边形"
+      ],
+      "explanation": "中点四边形为正方形需原四边形对角线互相垂直且相等。",
+      "paper_name": null,
+      "question_number": "K107-10",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K107-10"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "小嘉说:将二次函数y=x²的图象平移或翻折后经过点(2,0)有4种方法:(1)向右平移2个单位长度(2)向右平移1个单位长度,再向下平移1个单位长度(3)向下平移4个单位长度(4)沿x轴翻折,再向上平移4个单位长度你认为小嘉说的方法中正确的个数有（）",
+    "img_url": null,
+    "choices": {
+      "A": "1个",
+      "B": "2个",
+      "C": "3个",
+      "D": "4个"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年玉林市中考数学真题 第11题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "二次函数图象的平移与翻折"
+      ],
+      "explanation": "逐项验证：(x-2)²、(x-1)²-1、x²-4、-x²+4 在 x=2 时都为 0，四种方法都正确。",
+      "paper_name": null,
+      "question_number": "K107-11",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K107-11"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "计算:2÷(-2)=",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "-1"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年玉林市中考数学真题 第13题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "有理数的除法"
+      ],
+      "explanation": "2÷(-2)=-1。",
+      "paper_name": null,
+      "question_number": "K107-13",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K107-13"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "已知∠\\alpha=60°,则∠\\alpha的余角等于（）度。",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "30"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年玉林市中考数学真题 第15题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "余角"
+      ],
+      "explanation": "余角 = 90°-60° = 30°。",
+      "paper_name": null,
+      "question_number": "K107-15",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K107-15"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "已知一个正多边形的一个外角为36°,则这个正多边形的边数是（）",
+    "img_url": null,
+    "choices": {
+      "A": "7",
+      "B": "8",
+      "C": "9",
+      "D": "10"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年湖北省黄冈市中考数学试卷 第3题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "正多边形的外角"
+      ],
+      "explanation": "正多边形外角和 360°，360÷36=10，故为十边形。",
+      "paper_name": null,
+      "question_number": "K11-3",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K11-3"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "在平面直角坐标系中，若点A(a,-b)在第三象限，则点B(-ab,b)所在的象限是（）",
+    "img_url": null,
+    "choices": {
+      "A": "第一象限",
+      "B": "第二象限",
+      "C": "第三象限",
+      "D": "第四象限"
+    },
+    "answers": [
+      "A"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年湖北省黄冈市中考数学试卷 第6题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "平面直角坐标系中点的象限"
+      ],
+      "explanation": "A(a,-b) 在第三象限得 a<0、b>0，故 -ab>0，B(-ab,b) 在第一象限。",
+      "paper_name": null,
+      "question_number": "K11-6",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K11-6"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "若菱形的周长为16，高为2，则菱形两邻角的度数之比为（）",
+    "img_url": null,
+    "choices": {
+      "A": "4:1",
+      "B": "5:1",
+      "C": "6:1",
+      "D": "7:1"
+    },
+    "answers": [
+      "B"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年湖北省黄冈市中考数学试卷 第7题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "菱形的性质"
+      ],
+      "explanation": "边长 16÷4=4，高 2，sin(锐角)=1/2，锐角 30°、钝角 150°，比为 1:5。",
+      "paper_name": null,
+      "question_number": "K11-7",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K11-7"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "计算\\sqrt[3]{-8}=",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "-2"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年湖北省黄冈市中考数学试卷 第9题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "立方根"
+      ],
+      "explanation": "(-2)³=-8，故 ∛(-8)=-2。",
+      "paper_name": null,
+      "question_number": "K11-9",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K11-9"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "已知x_1,x_2是一元二次方程x²-2x-1=0的两根,则(1)/(x_1x_2)=（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "-1"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年湖北省黄冈市中考数学试卷 第10题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "一元二次方程根与系数的关系"
+      ],
+      "explanation": "由根与系数关系 x₁x₂=-1，故 1/(x₁x₂)=-1。",
+      "paper_name": null,
+      "question_number": "K11-10",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K11-10"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "若|x-2|+√(x+y)=0,则-1/2xy=（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "2"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年湖北省黄冈市中考数学试卷 第11题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "非负数的性质"
+      ],
+      "explanation": "两非负数之和为 0 得 x=2、y=-2，-½xy=-½×2×(-2)=2。",
+      "paper_name": null,
+      "question_number": "K11-11",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K11-11"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "计算:(y)/(x²-y²)÷(1-(x)/(x+y))的结果是（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "1/(x-y)"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年湖北省黄冈市中考数学试卷 第13题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "分式的化简"
+      ],
+      "explanation": "1-x/(x+y)=y/(x+y)，原式 = y/[(x-y)(x+y)] × (x+y)/y = 1/(x-y)。",
+      "paper_name": null,
+      "question_number": "K11-13",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K11-13"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "下列运算一定正确的是（）",
+    "img_url": null,
+    "choices": {
+      "A": "a²+a²=a^4",
+      "B": "a²•a^4=a^8",
+      "C": "(a²)^4=a^8",
+      "D": "(a+b)²=a²+b²"
+    },
+    "answers": [
+      "C"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第2题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "幂的运算"
+      ],
+      "explanation": "(a²)^4=a^8 正确；A 应为 2a²，B 应为 a^6，D 漏中间项。",
+      "paper_name": null,
+      "question_number": "K12-2",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-2"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "下列图形中既是轴对称图形又是中心对称图形的是",
+    "img_url": null,
+    "choices": {
+      "A": "扇形",
+      "B": "正方形",
+      "C": "等腰直角三角形",
+      "D": "正五边形"
+    },
+    "answers": [
+      "B"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第3题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "轴对称与中心对称图形"
+      ],
+      "explanation": "正方形既是轴对称图形又是中心对称图形。",
+      "paper_name": null,
+      "question_number": "K12-3",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-3"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "将抛物线y=x²向上平移3个单位长度,再向右平移5个单位长度,所得到的抛物线为（）",
+    "img_url": null,
+    "choices": {
+      "A": "y=(x+3)²+5",
+      "B": "y=(x-3)²+5",
+      "C": "y=(x+5)²+3",
+      "D": "y=(x-5)²+3"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第6题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "二次函数图象平移"
+      ],
+      "explanation": "上移 3 再右移 5：y=(x-5)²+3。",
+      "paper_name": null,
+      "question_number": "K12-6",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-6"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "方程(2)/(x+5)=(1)/(x-2)的解为（）",
+    "img_url": null,
+    "choices": {
+      "A": "x=-1",
+      "B": "x=5",
+      "C": "x=7",
+      "D": "x=9"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第8题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "分式方程的解法"
+      ],
+      "explanation": "2(x-2)=x+5，2x-4=x+5，x=9，检验分母不为 0。",
+      "paper_name": null,
+      "question_number": "K12-8",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-8"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "一个不透明的袋子中装有9个小球,其中6个红球、3个绿球,这些小球除颜色外无其他差别,从袋子中随机摸出一个小球.则摸出的小球是红球的概率是（）",
+    "img_url": null,
+    "choices": {
+      "A": "2/3",
+      "B": "1/2",
+      "C": "1/3",
+      "D": "1/9"
+    },
+    "answers": [
+      "A"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第9题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "统计与概率",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "简单事件的概率"
+      ],
+      "explanation": "6÷9=2/3。",
+      "paper_name": null,
+      "question_number": "K12-9",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-9"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "将数4790000用科学记数法表示为（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "4.79×10^6"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第11题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "科学记数法"
+      ],
+      "explanation": "4790000 = 4.79×10^6。",
+      "paper_name": null,
+      "question_number": "K12-11",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-11"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "在函数y=(x)/(x-7)中,自变量x的取值范围是（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "x≠7"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第12题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "函数自变量的取值范围"
+      ],
+      "explanation": "分母 x-7≠0，故 x≠7。",
+      "paper_name": null,
+      "question_number": "K12-12",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-12"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "已知反比例函数y=(k)/(x)的图象经过点(-3,4),则k的值为（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "-12"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第13题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "反比例函数解析式"
+      ],
+      "explanation": "代入 (-3,4)：4=k/(-3)，得 k=-12。",
+      "paper_name": null,
+      "question_number": "K12-13",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-13"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "计算√(24)+6√(1/6)的结果是（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "3√6"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第14题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "二次根式的运算"
+      ],
+      "explanation": "√24=2√6，6√(1/6)=√6，和为 3√6。",
+      "paper_name": null,
+      "question_number": "K12-14",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-14"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "把多项式m²n+6mn+9n分解因式的结果是（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "n(m+3)²"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第15题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "提公因式与公式法因式分解"
+      ],
+      "explanation": "m²n+6mn+9n=n(m²+6m+9)=n(m+3)²。",
+      "paper_name": null,
+      "question_number": "K12-15",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-15"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "抛物线y=3(x-1)²+8的顶点坐标为（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "(1,8)"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第16题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "二次函数的顶点"
+      ],
+      "explanation": "顶点式 y=3(x-1)²+8，顶点 (1,8)。",
+      "paper_name": null,
+      "question_number": "K12-16",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-16"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "不等式组\\{\\begin{array}{l}(x)/(3)≤-1,\\\\3x+5<2\\end{array}.的解集是（）",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "x≤-3"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第17题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "一元一次不等式组"
+      ],
+      "explanation": "x/3≤-1 得 x≤-3；3x+5<2 得 x<-1；取交集 x≤-3。",
+      "paper_name": null,
+      "question_number": "K12-17",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-17"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "一个扇形的面积是13πcm²,半径是6~cm,则此扇形的圆心角是（）度.",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "130"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第18题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "扇形的面积"
+      ],
+      "explanation": "扇形面积 nπr²/360=13π，r=6，得 n=130。",
+      "paper_name": null,
+      "question_number": "K12-18",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-18"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "先化简,再求代数式(1-(2)/(x+1))÷(x²-1)/(2x+2)的值,其中x=4cos30°-1.",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "√3/3"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2020年黑龙江省哈尔滨市中考数学试卷 第21题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "较难",
+      "knowledge_points": [
+        "分式化简求值"
+      ],
+      "explanation": "原式化简为 2/(x+1)；x=4cos30°-1=2√3-1，代入得 2/(2√3)=√3/3。",
+      "paper_name": null,
+      "question_number": "K12-21",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K12-21"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "-11的相反数是",
+    "img_url": null,
+    "choices": {
+      "A": "-11",
+      "B": "-1/11",
+      "C": "1/11",
+      "D": "11"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第1题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "相反数"
+      ],
+      "explanation": "-11 的相反数是 11。",
+      "paper_name": null,
+      "question_number": "K126-1",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-1"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "5G应用在福建省全面铺开,助力千行百业迎“智”变.截止2021年底,全省5G终端用户达1397.6万户.数据13976000用科学记数法表示为",
+    "img_url": null,
+    "choices": {
+      "A": "13976×10³",
+      "B": "1397.6×10^4",
+      "C": "1.3976×10^7",
+      "D": "0.13976×10^8"
+    },
+    "answers": [
+      "C"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第3题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "科学记数法"
+      ],
+      "explanation": "13976000 = 1.3976×10^7。",
+      "paper_name": null,
+      "question_number": "K126-3",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-3"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "不等式组\\{\\begin{array}{l}x-1>0,\\\\x-3≤slant0\\end{array}.的解集是",
+    "img_url": null,
+    "choices": {
+      "A": "x>1",
+      "B": "1<x<3",
+      "C": "1<x≤slant3",
+      "D": "x≤slant3"
+    },
+    "answers": [
+      "C"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第6题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "一元一次不等式组"
+      ],
+      "explanation": "x>1 与 x≤3 取交集得 1<x≤3。",
+      "paper_name": null,
+      "question_number": "K126-6",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-6"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "化简(3a²)²的结果是",
+    "img_url": null,
+    "choices": {
+      "A": "9a²",
+      "B": "6a²",
+      "C": "9a^4",
+      "D": "3a^4"
+    },
+    "answers": [
+      "C"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第7题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "积的乘方"
+      ],
+      "explanation": "(3a²)²=9a^4。",
+      "paper_name": null,
+      "question_number": "K126-7",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-7"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "四边形的外角和度数是",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "360"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第11题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "图形与几何",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "多边形的外角和"
+      ],
+      "explanation": "任意四边形的外角和均为 360°。",
+      "paper_name": null,
+      "question_number": "K126-11",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-11"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "一个不透明的袋中装有3个红球和2个白球,这些球除颜色外无其他差别.现随机从袋中摸出一个球,这个球是红球的概率是",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "3/5"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第13题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "统计与概率",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "简单事件的概率"
+      ],
+      "explanation": "3 红 2 白共 5 个，摸到红球概率 3/5。",
+      "paper_name": null,
+      "question_number": "K126-13",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-13"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "推理是数学的基本思维方式,若推理过程不严谨,则推理结果可能产生错误.例如,有人声称可以证明“任意一个实数都等于0”,并证明如下:设任意一个实数为x,令x=m,①等式两边都乘以x,得x²=mx.②等式两边都减m²,得x²-m²=mx-m².③等式两边分别分解因式,得(x+m)(x-m)=m(x-m).④等式两边都除以x-m,得x+m=m.⑤等式两边都减m,得x=0.所以任意一个实数都等于0.以上推理过程中,开始出现错误的那一步对应的序号是",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "④"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第15题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "中等",
+      "knowledge_points": [
+        "等式的基本性质"
+      ],
+      "explanation": "由 x=m 得 x-m=0，第④步两边除以 0 不成立，错误由此开始。",
+      "paper_name": null,
+      "question_number": "K126-15",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-15"
+    }
+  },
+  {
+    "question_type": "fill_blank",
+    "question": "已知抛物线y=x²+2x-n与x轴交于A,B两点,抛物线y=x²-2x-n与x轴交于C,D两点,其中n>0.若AD=2BC,则n的值为",
+    "img_url": null,
+    "choices": {},
+    "answers": [
+      "8"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年福建中考数学真题 第16题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "较难",
+      "knowledge_points": [
+        "二次函数与一元二次方程"
+      ],
+      "explanation": "A(-1-√(1+n),0)、D(1+√(1+n),0)，AD=2+2s；B(-1+s,0)、C(1-s,0)，BC=2s-2。由 AD=2BC 得 s=3，即 1+n=9，n=8。",
+      "paper_name": null,
+      "question_number": "K126-16",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K126-16"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "若2^4×2²=2^m,则m的值为",
+    "img_url": null,
+    "choices": {
+      "A": "8",
+      "B": "6",
+      "C": "5",
+      "D": "2"
+    },
+    "answers": [
+      "B"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年内蒙古包头市中考数学答案 第1题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "同底数幂的乘法"
+      ],
+      "explanation": "2^4×2²=2^6，故 m=6。",
+      "paper_name": null,
+      "question_number": "K162-1",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K162-1"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "若a,b互为相反数,c的倒数是4,则3a+3b-4c的值为",
+    "img_url": null,
+    "choices": {
+      "A": "-8",
+      "B": "-5",
+      "C": "-1",
+      "D": "16"
+    },
+    "answers": [
+      "C"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年内蒙古包头市中考数学答案 第2题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "相反数与倒数"
+      ],
+      "explanation": "a+b=0，c=1/4，3a+3b-4c=0-1=-1。",
+      "paper_name": null,
+      "question_number": "K162-2",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K162-2"
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "若m>n,则下列不等式中正确的是",
+    "img_url": null,
+    "choices": {
+      "A": "m-2<n-2",
+      "B": "-1/2m>-1/2n",
+      "C": "n-m>0",
+      "D": "1-2m<1-2n"
+    },
+    "answers": [
+      "D"
+    ],
+    "grade": 9,
+    "subject": "数学",
+    "source": "2022年内蒙古包头市中考数学答案 第3题（原题收录）",
+    "source_url": null,
+    "meta_data": {
+      "group_name": "初中数学 Educational-LLM Benchmark",
+      "subset": "中考真题",
+      "domain": "数与代数",
+      "difficulty": "基础",
+      "knowledge_points": [
+        "不等式的基本性质"
+      ],
+      "explanation": "m>n 时 -2m<-2n，故 1-2m<1-2n 成立；其余三项均不成立。",
+      "paper_name": null,
+      "question_number": "K162-3",
+      "source_type": "真题",
+      "verify_status": "答案经逐题求解校验",
+      "original_id": "K162-3"
+    }
   }
 ]
