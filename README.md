@@ -105,7 +105,8 @@
 ├── dataset/
 │   ├── questions.json          # 交付用数据集（统一模板）
 │   ├── questions.jsonl         # 同上，一行一题
-│   └── manifest.json           # 规模与来源清单
+│   ├── manifest.json           # 规模与来源清单
+│   └── SOURCES.md              # 数据来源说明（人工可读）
 ├── data/
 │   ├── math_benchmark.json     # 中考真题源数据
 │   └── sources/*.json          # 按试卷分片的原始题目
@@ -125,6 +126,9 @@ uv run python scripts/build_submission.py
 ```
 
 ## 数据来源说明
+
+> 完整来源清单见 **`dataset/SOURCES.md`**（含网站入口、试卷 ID、许可协议与字段对应关系）。
+> 1205 题中 1032 题的 `source_url` 已填入可直达的链接，其余 173 题为早期收录、无稳定单题链接。
 
 **1. 中考真题（228 题）**
 来自公开可访问的各地中考原卷，每题在 `source` 标注年份、地区与题号，可回溯核对。

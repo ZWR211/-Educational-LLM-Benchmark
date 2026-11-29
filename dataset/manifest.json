@@ -14,7 +14,23 @@
     "较难": 56
   },
   "sources": [
-    "中考真题：2021–2026 年各省市中考数学原卷（20 份）",
-    "初中竞赛与名校试题：学而思 TAL-SCQ5K-CN 初中子集（math-eval/TAL-SCQ5K）"
+    {
+      "name": "中考真题（人工校验）",
+      "count": 173,
+      "url": "https://github.com/ZWR211/-Educational-LLM-Benchmark/tree/main/data/sources",
+      "detail": "2021–2026 年各省市中考数学原卷 20 份，覆盖 12 省市"
+    },
+    {
+      "name": "中考真题（求解校验）",
+      "count": 55,
+      "url": "https://kmath.cn/math/Paper_List.aspx",
+      "detail": "科数网收录的中考原卷 9 份，题目页链接见各题 source_url"
+    },
+    {
+      "name": "学而思 TAL-SCQ5K-CN",
+      "count": 977,
+      "url": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K",
+      "detail": "MIT 许可，取 mid_math（初中）子集"
+    }
   ]
 }

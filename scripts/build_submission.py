@@ -103,7 +103,7 @@ def from_tal(r):
         "grade": 9,
         "subject": "数学",
         "source": ("学而思 TAL-SCQ5K-CN 初中数学｜" + src) if src else "学而思 TAL-SCQ5K-CN 初中数学",
-        "source_url": None,
+        "source_url": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K",
         "meta_data": {
             "group_name": GROUP,
             "subset": "初中竞赛与名校试题",
@@ -138,7 +138,7 @@ def from_extra(cand, a):
         "grade": 9,
         "subject": "数学",
         "source": f"{cand['paper_title']} 第{no}题（原题收录）",
-        "source_url": None,
+        "source_url": f"https://kmath.cn/math/papername.aspx?paperid={cand['paper_id']}",
         "meta_data": {
             "group_name": GROUP,
             "subset": "中考真题",
@@ -235,8 +235,24 @@ def main():
             "by_type": dict(Counter(r["question_type"] for r in rows)),
             "by_difficulty": dict(Counter(r["meta_data"]["difficulty"] for r in rows)),
             "sources": [
-                "中考真题：2021–2026 年各省市中考数学原卷（20 份）",
-                "初中竞赛与名校试题：学而思 TAL-SCQ5K-CN 初中子集（math-eval/TAL-SCQ5K）",
+                {
+                    "name": "中考真题（人工校验）",
+                    "count": sum(1 for r in rows if r["meta_data"]["verify_status"] == "已人工校验"),
+                    "url": "https://github.com/ZWR211/-Educational-LLM-Benchmark/tree/main/data/sources",
+                    "detail": "2021–2026 年各省市中考数学原卷 20 份，覆盖 12 省市",
+                },
+                {
+                    "name": "中考真题（求解校验）",
+                    "count": sum(1 for r in rows if r["meta_data"]["verify_status"] == "答案经逐题求解校验"),
+                    "url": "https://kmath.cn/math/Paper_List.aspx",
+                    "detail": "科数网收录的中考原卷 9 份，题目页链接见各题 source_url",
+                },
+                {
+                    "name": "学而思 TAL-SCQ5K-CN",
+                    "count": sum(1 for r in rows if r["meta_data"]["verify_status"] == "答案来自原始题集"),
+                    "url": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K",
+                    "detail": "MIT 许可，取 mid_math（初中）子集",
+                },
             ],
         }, f, ensure_ascii=False, indent=2)
 
